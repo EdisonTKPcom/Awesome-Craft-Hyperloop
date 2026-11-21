@@ -7,3 +7,5 @@ swissloop/ControlPanel	9	5	LGPL-3.0	JavaScript	2022-12-05	0
 Hyperloop-UPV/adj	3	0	none	none	2026-07-23	0
 Hyperloop-UPV/LCU-Slave-H11	1	0	MIT	Python	2026-07-18	0
 Hyperloop-UPV/ST-LIB	11	0	none	C++	2026-11-20	0
+Hyp-ed/hyped-2027	3	1	GPL-3.0	Rust	2026-11-21	0
+UTHT/EM-FEA	2	5	none	VBScript	2021-11-19	0

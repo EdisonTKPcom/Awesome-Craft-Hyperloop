@@ -6,15 +6,15 @@
 
 <img src="assets/craft-hyperloop.svg" alt="Pixel-art evening workshop with a generic test-tube section, a small pod silhouette inside the bore, and a control panel, labelled CRAFT HYPERLOOP" width="100%">
 
-![Tools](https://img.shields.io/badge/tools-9-6366f1?style=for-the-badge)
-[![Categories](https://img.shields.io/badge/categories-3-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-62-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+![Tools](https://img.shields.io/badge/tools-11-6366f1?style=for-the-badge)
+[![Categories](https://img.shields.io/badge/categories-4-0ea5e9?style=for-the-badge)](#contents)
+[![Combined stars](https://img.shields.io/badge/combined_stars-67-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Hyperloop?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Hyperloop/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Hyperloop?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Hyperloop/commits/main)
 
 </div>
 
-This list covers open-source software from student hyperloop teams: pod control code, ground-station and telemetry interfaces, and shared firmware libraries. The SpaceX Hyperloop Pod Competition ran from 2015 to 2019. The Boring Company describes it as student and hobbyist competitions held over those years, and archived SpaceX competition pages and contemporary reporting place the fourth event in July 2019. Bloomberg, Reuters and the BBC reported in December 2023 that Hyperloop One was shutting down, with remaining staff finishing at the end of that year; Engadget reported a staff confirmation of that Bloomberg account. This list does not treat a commercial passenger hyperloop as a completed system. Vendor or project claims about operational routes, passenger service or top speeds should be read as <span class="ev-goal">GOAL</span> unless a named source is given. TUM Hyperloop's public GitHub organisation in this snapshot contained only a stale demonstrator frontend and related files, not pod-control software, so those repositories are not listed. Some otherwise useful student repositories are listed even though they have no licence file; that is flagged in the entry. Descriptions come from each project's own README. Every GitHub entry below was checked on 2026-11-22.
+This list covers open-source software from student hyperloop teams: pod control code, ground-station and telemetry interfaces, shared firmware libraries, and a short set of electromagnetic design tools. The concept was published in August 2013 as the SpaceX Hyperloop Alpha paper; an archived copy is at [this 2013 snapshot](https://web.archive.org/web/20131004222552/http://www.spacex.com/sites/spacex/files/hyperloop_alpha.pdf). That paper is a design document, not software, so it is not a list entry. The University of Edinburgh team also publishes earlier year-specific repositories under the [Hyp-ed](https://github.com/Hyp-ed) organisation; this list includes the current 2027 tree. The SpaceX Hyperloop Pod Competition ran from 2015 to 2019. The Boring Company describes it as student and hobbyist competitions held over those years, and archived SpaceX competition pages and contemporary reporting place the fourth event in July 2019. Bloomberg, Reuters and the BBC reported in December 2023 that Hyperloop One was shutting down, with remaining staff finishing at the end of that year; Engadget reported a staff confirmation of that Bloomberg account. This list does not treat a commercial passenger hyperloop as a completed system. Vendor or project claims about operational routes, passenger service or top speeds should be read as <span class="ev-goal">GOAL</span> unless a named source is given. TUM Hyperloop's public GitHub organisation in this snapshot contained only a stale demonstrator frontend and related files, not pod-control software, so those repositories are not listed. Some otherwise useful student repositories are listed even though they have no licence file; that is flagged in the entry. Descriptions come from each project's own README. Every GitHub entry below was checked on 2026-11-22.
 
 ## Contents
 
@@ -22,6 +22,7 @@ This list covers open-source software from student hyperloop teams: pod control 
 - [Student pod software](#student-pod-software)
 - [Control stations and GUIs](#control-stations-and-guis)
 - [Firmware libraries and protocols](#firmware-libraries-and-protocols)
+- [Simulation and electromagnetic design](#simulation-and-electromagnetic-design)
 - [Related lists](#related-lists)
 - [Star history](#star-history)
 
@@ -35,12 +36,12 @@ This list covers open-source software from student hyperloop teams: pod control 
 
 <table>
 <tr>
-<td align="center"><h2><span class="ev-fact">9</span></h2>listed projects</td>
-<td align="center"><h2><span class="ev-fact">3</span></h2>categories</td>
-<td align="center"><h2><span class="ev-est">62</span></h2>combined GitHub stars</td>
-<td align="center"><h2><span class="ev-est">9</span></h2>combined forks</td>
-<td align="center"><h2><span class="ev-est">3/9</span></h2>pushed in the last 30 days</td>
-<td align="center"><h2><span class="ev-fact">7</span></h2>languages</td>
+<td align="center"><h2><span class="ev-fact">11</span></h2>listed projects</td>
+<td align="center"><h2><span class="ev-fact">4</span></h2>categories</td>
+<td align="center"><h2><span class="ev-est">67</span></h2>combined GitHub stars</td>
+<td align="center"><h2><span class="ev-est">15</span></h2>combined forks</td>
+<td align="center"><h2><span class="ev-est">4/11</span></h2>pushed in the last 30 days</td>
+<td align="center"><h2><span class="ev-fact">8</span></h2>languages</td>
 </tr>
 </table>
 
@@ -60,8 +61,8 @@ This snapshot's dashboard has no GOAL figures. None of the dashboard numbers com
 - Star counts, fork counts, licences and archived flags are <span class="ev-fact">FACT</span> values from each project's public GitHub repository page on 2026-11-22. The unauthenticated GitHub REST API was rate-limited on the machine that built this snapshot, so those pages were used instead of `GET /repos`.
 - Last-push dates are <span class="ev-fact">FACT</span> values from each repository's commits Atom feed on 2026-11-22. Existence of every GitHub URL was checked with `git ls-remote`.
 - Primary languages are <span class="ev-fact">FACT</span> values from the shields.io GitHub linguist language badge on 2026-11-22. Repositories with no detectable language are omitted from the language count.
-- Combined stars (<span class="ev-est">62</span>) and combined forks (<span class="ev-est">9</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (9 of 9 entries for stars, 9 of 9 for forks).
-- Pushed in the last 30 days (<span class="ev-est">3/9</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
+- Combined stars (<span class="ev-est">67</span>) and combined forks (<span class="ev-est">15</span>) are <span class="ev-est">ESTIMATE</span>s: the arithmetic sum of those per-repository FACT counts, with no weighting and no unique-user deduplication. A person who stars two projects is counted twice. The totals cover only repositories for which that field was counted (11 of 11 entries for stars, 11 of 11 for forks).
+- Pushed in the last 30 days (<span class="ev-est">4/11</span>) is an <span class="ev-est">ESTIMATE</span>: the number of listed entries whose FACT last-push date is on or after 2026-10-23. The denominator is the number of entries for which a date was counted.
 - Language and category counts, and the licence badges, are <span class="ev-est">ESTIMATE</span>s of FACT fields. Star badges next to each entry update live and may differ from this snapshot.
 
 ### 🏆 Leaderboard
@@ -76,9 +77,10 @@ Star counts in this table are FACT values from the snapshot. The bars are only a
 <tr><td align="center">4</td><td><b>Serpenta</b></td><td>Control stations and GUIs</td><td align="right"><span class="ev-fact">10</span></td><td><code>█████████████████</code></td></tr>
 <tr><td align="center">5</td><td><b>Swissloop Control Panel</b></td><td>Control stations and GUIs</td><td align="right"><span class="ev-fact">9</span></td><td><code>███████████████</code></td></tr>
 <tr><td align="center">6</td><td><b>Theia</b></td><td>Student pod software</td><td align="right"><span class="ev-fact">4</span></td><td><code>███████</code></td></tr>
-<tr><td align="center">7</td><td><b>ADJ</b></td><td>Firmware libraries and protocols</td><td align="right"><span class="ev-fact">3</span></td><td><code>█████</code></td></tr>
-<tr><td align="center">8</td><td><b>Hypervisor</b></td><td>Control stations and GUIs</td><td align="right"><span class="ev-fact">1</span></td><td><code>██</code></td></tr>
-<tr><td align="center">9</td><td><b>LCU Slave</b></td><td>Firmware libraries and protocols</td><td align="right"><span class="ev-fact">1</span></td><td><code>██</code></td></tr>
+<tr><td align="center">7</td><td><b>HYPED 2027</b></td><td>Student pod software</td><td align="right"><span class="ev-fact">3</span></td><td><code>█████</code></td></tr>
+<tr><td align="center">8</td><td><b>ADJ</b></td><td>Firmware libraries and protocols</td><td align="right"><span class="ev-fact">3</span></td><td><code>█████</code></td></tr>
+<tr><td align="center">9</td><td><b>UTHT EM-FEA</b></td><td>Simulation and electromagnetic design</td><td align="right"><span class="ev-fact">2</span></td><td><code>███</code></td></tr>
+<tr><td align="center">10</td><td><b>Hypervisor</b></td><td>Control stations and GUIs</td><td align="right"><span class="ev-fact">1</span></td><td><code>██</code></td></tr>
 </table>
 
 
@@ -89,14 +91,15 @@ These category totals are ESTIMATE sums of the per-repository FACT star counts.
 ```mermaid
 pie showData
     title Combined GitHub stars by category
-    "Student pod software" : 16
+    "Student pod software" : 19
     "Control stations and GUIs" : 31
     "Firmware libraries and protocols" : 15
+    "Simulation and electromagnetic design" : 2
 ```
 
 ### Licences
 
-![None](https://img.shields.io/badge/None-4-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-3-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-1-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-1-64748b?style=flat-square)
+![None](https://img.shields.io/badge/None-5-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-3-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![LGPL-3.0](https://img.shields.io/badge/LGPL--3.0-1-64748b?style=flat-square)
 
 These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each repository. "Custom" or "None" means GitHub could not match a standard SPDX licence. Where a licence file in the tree could be read, the entry text names it. Read each project licence before you use it. Many student repositories have no licence file, which is flagged in the entry text. Stale projects are also flagged.
 
@@ -105,6 +108,7 @@ These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each
 Open control software from student teams. Delft Hyperloop published control code for Helios III and Theia; neither repository had a licence file in this snapshot, and both are stale by the twelve-month rule used in this series.
 
 - [Helios III](https://github.com/delft-hyperloop/Helios_III) - Control code for Delft Hyperloop 08's Helios III pod, including the main application and a ground-station frontend and backend. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2024-11-26. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/Helios_III?style=flat-square&label=%E2%AD%90)
+- [HYPED 2027](https://github.com/Hyp-ed/hyped-2027) - Pod-side and telemetry code for the University of Edinburgh Hyperloop Team's 2027 pod, with Rust/Embassy firmware on STM32 microcontrollers and a TypeScript base station. ![Stars](https://img.shields.io/github/stars/Hyp-ed/hyped-2027?style=flat-square&label=%E2%AD%90)
 - [Theia](https://github.com/delft-hyperloop/DH09-sw) - Control code and ground station for Delft Hyperloop 09's Theia pod. The README presents the repository as the brains of the pod and says the team made the code base open source. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2025-07-24. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/DH09-sw?style=flat-square&label=%E2%AD%90)
 
 ## Control stations and GUIs
@@ -123,6 +127,12 @@ Shared board libraries, packet schemas and board firmware from Hyperloop UPV. ST
 - [ADJ](https://github.com/Hyperloop-UPV/adj) - Configuration format used by the Hyperloop UPV Control Station, a collection of JSON files that define boards, measurements, packets and general system information. No licence file was present at the repository HEAD on 2026-11-22. ![Stars](https://img.shields.io/github/stars/Hyperloop-UPV/adj?style=flat-square&label=%E2%AD%90)
 - [LCU Slave](https://github.com/Hyperloop-UPV/LCU-Slave-H11) - STM32 firmware for a Hyperloop UPV LCU Slave board, based on the team's CMake and VS Code firmware template and the ST-LIB library. ![Stars](https://img.shields.io/github/stars/Hyperloop-UPV/LCU-Slave-H11?style=flat-square&label=%E2%AD%90)
 - [ST-LIB](https://github.com/Hyperloop-UPV/ST-LIB) - C++ library to simplify STM32 H7 firmware development, organised into HALAL, ST-LIB_LOW and ST-LIB_HIGH layers. No licence file was present at the repository HEAD on 2026-11-22. ![Stars](https://img.shields.io/github/stars/Hyperloop-UPV/ST-LIB?style=flat-square&label=%E2%AD%90)
+
+## Simulation and electromagnetic design
+
+Open simulation and finite-element work for linear induction motors and related levitation hardware. Ready-made, actively maintained hyperloop system models are rare.
+
+- [UTHT EM-FEA](https://github.com/UTHT/EM-FEA) - Electromagnetic finite-element analysis for hyperloop propulsion and levitation, including MATLAB/FEMM and MagNet simulations of double-sided and transverse-flux linear induction motors. No licence file was found in the repository. Last push 2021-11-19. ![Stars](https://img.shields.io/github/stars/UTHT/EM-FEA?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
 
