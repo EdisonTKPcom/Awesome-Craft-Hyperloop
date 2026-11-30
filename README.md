@@ -107,9 +107,9 @@ These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each
 
 Open control software from student teams. Delft Hyperloop published control code for Helios III and Theia; neither repository had a licence file in this snapshot, and both are stale by the twelve-month rule used in this series.
 
-- [Helios III](https://github.com/delft-hyperloop/Helios_III) - Control code for Delft Hyperloop 08's Helios III pod, including the main application and a ground-station frontend and backend. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2024-11-26. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/Helios_III?style=flat-square&label=%E2%AD%90)
+- [Helios III](https://github.com/delft-hyperloop/Helios_III) - Control code for Delft Hyperloop 08's Helios III pod, including the main application and a ground-station frontend and backend. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2024-11-26. Stale: last push 2024-11-26, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/Helios_III?style=flat-square&label=%E2%AD%90)
 - [HYPED 2027](https://github.com/Hyp-ed/hyped-2027) - Pod-side and telemetry code for the University of Edinburgh Hyperloop Team's 2027 pod, with Rust/Embassy firmware on STM32 microcontrollers and a TypeScript base station. ![Stars](https://img.shields.io/github/stars/Hyp-ed/hyped-2027?style=flat-square&label=%E2%AD%90)
-- [Theia](https://github.com/delft-hyperloop/DH09-sw) - Control code and ground station for Delft Hyperloop 09's Theia pod. The README presents the repository as the brains of the pod and says the team made the code base open source. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2025-07-24. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/DH09-sw?style=flat-square&label=%E2%AD%90)
+- [Theia](https://github.com/delft-hyperloop/DH09-sw) - Control code and ground station for Delft Hyperloop 09's Theia pod. The README presents the repository as the brains of the pod and says the team made the code base open source. No licence file was present at the repository HEAD on 2026-11-22. The last push in this snapshot was 2025-07-24. Stale: last push 2025-07-24, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/DH09-sw?style=flat-square&label=%E2%AD%90)
 
 ## Control stations and GUIs
 
@@ -117,8 +117,8 @@ Ground-station, telemetry and operator interfaces used to run and watch a pod or
 
 - [Hyperloop UPV Control Station](https://github.com/Hyperloop-UPV/software) - Hyperloop UPV's Control Station and Ethernet View monorepo for the H11 season, used to receive and send data from and to a hyperloop prototype. ![Stars](https://img.shields.io/github/stars/Hyperloop-UPV/software?style=flat-square&label=%E2%AD%90)
 - [Hypervisor](https://github.com/Hyperloop-UPV/Hypervisor) - Full-stack real-time telemetry platform for public Hyperloop demos, capturing live packet data and visualising system state via SSE streaming. ![Stars](https://img.shields.io/github/stars/Hyperloop-UPV/Hypervisor?style=flat-square&label=%E2%AD%90)
-- [Serpenta](https://github.com/delft-hyperloop/serpenta) - GUI standard created by Delft Hyperloop 08, published as a long-term open-source product for building mission-critical GUIs. The last push in this snapshot was 2025-09-11. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/serpenta?style=flat-square&label=%E2%AD%90)
-- [Swissloop Control Panel](https://github.com/swissloop/ControlPanel) - Control and visualisation software for the telemetry data of Swissloop prototypes, implemented as an Electron application. The README says the most recent version was developed during the 2021/2022 season. The last push in this snapshot was 2022-12-05. ![Stars](https://img.shields.io/github/stars/swissloop/ControlPanel?style=flat-square&label=%E2%AD%90)
+- [Serpenta](https://github.com/delft-hyperloop/serpenta) - GUI standard created by Delft Hyperloop 08, published as a long-term open-source product for building mission-critical GUIs. The last push in this snapshot was 2025-09-11. Stale: last push 2025-09-11, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/delft-hyperloop/serpenta?style=flat-square&label=%E2%AD%90)
+- [Swissloop Control Panel](https://github.com/swissloop/ControlPanel) - Control and visualisation software for the telemetry data of Swissloop prototypes, implemented as an Electron application. The README says the most recent version was developed during the 2021/2022 season. The last push in this snapshot was 2022-12-05. Stale: last push 2023-01-23, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/swissloop/ControlPanel?style=flat-square&label=%E2%AD%90)
 
 ## Firmware libraries and protocols
 
@@ -132,7 +132,7 @@ Shared board libraries, packet schemas and board firmware from Hyperloop UPV. ST
 
 Open simulation and finite-element work for linear induction motors and related levitation hardware. Ready-made, actively maintained hyperloop system models are rare.
 
-- [UTHT EM-FEA](https://github.com/UTHT/EM-FEA) - Electromagnetic finite-element analysis for hyperloop propulsion and levitation, including MATLAB/FEMM and MagNet simulations of double-sided and transverse-flux linear induction motors. No licence file was found in the repository. Last push 2021-11-19. ![Stars](https://img.shields.io/github/stars/UTHT/EM-FEA?style=flat-square&label=%E2%AD%90)
+- [UTHT EM-FEA](https://github.com/UTHT/EM-FEA) - Electromagnetic finite-element analysis for hyperloop propulsion and levitation, including MATLAB/FEMM and MagNet simulations of double-sided and transverse-flux linear induction motors. No licence file was found in the repository. Last push 2021-11-19. Stale: last push 2021-11-19, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/UTHT/EM-FEA?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
 
